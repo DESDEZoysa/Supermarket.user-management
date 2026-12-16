@@ -1,11 +1,11 @@
-package com.eranga.supermarket.auth_server.service.impl;
+package com.eranga.supermarket.user.management.service.impl;
 
-import com.eranga.supermarket.auth_server.model.dto.AppUserDto;
-import com.eranga.supermarket.auth_server.model.dto.AuthenticationDto;
-import com.eranga.supermarket.auth_server.model.mapper.AppUserMapper;
-import com.eranga.supermarket.auth_server.model.mapper.AuthenticationDtoMapper;
-import com.eranga.supermarket.auth_server.repository.AppUserRepository;
-import com.eranga.supermarket.auth_server.service.AuthenticationService;
+import com.eranga.supermarket.user.management.model.dto.AuthenticationDto;
+import com.eranga.supermarket.user.management.model.mapper.AppUserMapper;
+import com.eranga.supermarket.user.management.model.mapper.AuthenticationDtoMapper;
+import com.eranga.supermarket.user.management.service.AuthenticationService;
+import com.eranga.supermarket.securit.starter.model.dto.AppUserDto;
+import com.eranga.supermarket.securit.starter.repository.AppUserRepository;
 import jakarta.servlet.http.HttpServletRequest;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.authentication.AuthenticationManager;
@@ -22,7 +22,6 @@ public class AuthenticationServiceImpl implements AuthenticationService {
     private final AppUserRepository appUserRepository;
     private final AuthenticationManager authenticationManager;
     private final AuthenticationDtoMapper authenticationDtoMapper;
-    private final JwtServiceImpl jwtService;
 
     @Override
     public AuthenticationDto register(AppUserDto appUserDto) {

@@ -1,7 +1,5 @@
-package com.eranga.supermarket.auth_server.controller;
+package com.eranga.supermarket.user.management.controller;
 
-import com.eranga.supermarket.auth_server.model.entity.SecurityDetailsEntity;
-import com.eranga.supermarket.auth_server.repository.SecurityDetailsRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
 
@@ -10,7 +8,7 @@ import org.springframework.web.bind.annotation.*;
 @RequiredArgsConstructor
 public class AdminController {
 
-    private final SecurityDetailsRepository securityDetailsRepository;
+//    private final SecurityDetailsRepository securityDetailsRepository;
 
     @GetMapping()
     public String getAdmin(){
@@ -29,7 +27,7 @@ public class AdminController {
 
     @PostMapping("/addSecurityDetails")
     public String AddSecurityDetails(){
-        securityDetailsRepository.save(SecurityDetailsEntity.builder().key("scwfedfwe").build());
+//        securityDetailsRepository.save(SecurityDetailsEntity.builder().key("scwfedfwe").build());
         return "Post AddSecurityDetails";
     }
 

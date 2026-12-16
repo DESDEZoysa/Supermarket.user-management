@@ -1,8 +1,8 @@
-package com.eranga.supermarket.auth_server.model.mapper;
+package com.eranga.supermarket.user.management.model.mapper;
 
-import com.eranga.supermarket.auth_server.model.dto.AppUserDto;
-import com.eranga.supermarket.auth_server.model.dto.AuthenticationDto;
-import com.eranga.supermarket.auth_server.service.JwtService;
+import com.eranga.supermarket.user.management.model.dto.AuthenticationDto;
+import com.eranga.supermarket.securit.starter.model.dto.AppUserDto;
+import com.eranga.supermarket.securit.starter.service.JwtService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Component;
 

@@ -1,7 +1,8 @@
-package com.eranga.supermarket.auth_server.model.mapper;
+package com.eranga.supermarket.user.management.model.mapper;
 
-import com.eranga.supermarket.auth_server.model.dto.AppUserDto;
-import com.eranga.supermarket.auth_server.model.entity.AppUserEntity;
+
+import com.eranga.supermarket.securit.starter.model.dto.AppUserDto;
+import com.eranga.supermarket.securit.starter.model.entity.AppUserEntity;
 import org.springframework.stereotype.Component;
 
 @Component

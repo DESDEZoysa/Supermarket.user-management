@@ -1,4 +1,4 @@
-package com.eranga.supermarket.auth_server;
+package com.eranga.supermarket.user.management;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

@@ -1,8 +1,8 @@
-package com.eranga.supermarket.auth_server.controller;
+package com.eranga.supermarket.user.management.controller;
 
-import com.eranga.supermarket.auth_server.model.dto.AppUserDto;
-import com.eranga.supermarket.auth_server.model.dto.AuthenticationDto;
-import com.eranga.supermarket.auth_server.service.AuthenticationService;
+import com.eranga.supermarket.user.management.model.dto.AuthenticationDto;
+import com.eranga.supermarket.user.management.service.AuthenticationService;
+import com.eranga.supermarket.securit.starter.model.dto.AppUserDto;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
 

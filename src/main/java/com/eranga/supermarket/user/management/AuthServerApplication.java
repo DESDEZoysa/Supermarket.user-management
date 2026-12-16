@@ -1,4 +1,4 @@
-package com.eranga.supermarket.auth_server;
+package com.eranga.supermarket.user.management;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

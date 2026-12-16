@@ -1,4 +1,4 @@
-package com.eranga.supermarket.auth_server.model.dto;
+package com.eranga.supermarket.user.management.model.dto;
 
 import lombok.*;
 

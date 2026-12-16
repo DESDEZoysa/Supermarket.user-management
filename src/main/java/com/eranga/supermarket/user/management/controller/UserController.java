@@ -1,10 +1,10 @@
-package com.eranga.supermarket.auth_server.controller;
+package com.eranga.supermarket.user.management.controller;
 
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
-@RequestMapping("user")
+@RequestMapping("auth/user")
 @RequiredArgsConstructor
 public class UserController {
 

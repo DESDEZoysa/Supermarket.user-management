@@ -1,4 +1,4 @@
-package com.eranga.supermarket.auth_server.controller;
+package com.eranga.supermarket.user.management.controller;
 
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
