@@ -8,6 +8,7 @@ import com.eranga.supermarket.securit.starter.model.dto.AppUserDto;
 import com.eranga.supermarket.securit.starter.repository.AppUserRepository;
 import jakarta.servlet.http.HttpServletRequest;
 import lombok.RequiredArgsConstructor;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.security.authentication.AuthenticationManager;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
@@ -24,6 +25,9 @@ public class AuthenticationServiceImpl implements AuthenticationService {
     private final AuthenticationDtoMapper authenticationDtoMapper;
 
     @Override
+    @PreAuthorize(
+            "@userCreationFilter.canCreate(authentication, #p0.userRole)"
+    )
     public AuthenticationDto register(AppUserDto appUserDto) {
         appUserDto.setPassword(this.bCryptPasswordEncoder.encode(appUserDto.getPassword()));
         this.appUserRepository.save(appUserMapper.mapDtoToEntity(appUserDto));
